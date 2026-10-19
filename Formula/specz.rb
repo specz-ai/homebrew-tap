@@ -3,15 +3,15 @@ class Specz < Formula
 
   desc "OAuth-connected command-line client for Specz"
   homepage "https://specz.ai"
-  url "https://github.com/specz-ai/homebrew-tap/releases/download/v0.8.0/specz_cli-0.8.0.tar.gz"
-  sha256 "e6fd7d86a5051aac763d061e365e4070ac3d9928daee3be43240b37b8bddfb2c"
-  version "0.8.0"
+  url "https://github.com/specz-ai/homebrew-tap/releases/download/v0.9.0/specz_cli-0.9.0.tar.gz"
+  sha256 "811858da34c1460e7424dc4354badd6e12b7496b71b98b13b1b4e00ce469cb20"
+  version "0.9.0"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/specz-ai/homebrew-tap/releases/download/v0.8.0"
-    sha256 cellar: :any, arm64_sequoia: "489315fc2bc22e105ed76a9353af51ae07feb66be6744b371493defb5bec0092"
-    sha256 cellar: :any, sequoia:       "1cc14e4a6a6dffefb51ee544fa8073737ea0596651edbd14e186b5aae78097b5"
+    root_url "https://github.com/specz-ai/homebrew-tap/releases/download/v0.9.0"
+    sha256 cellar: :any, arm64_sequoia: "f7cfd1bc783505eac4aca5708f72dbf3c97e02de5908557ab28de75843236e8c"
+    sha256 cellar: :any, sequoia:       "0a876475e7ca2d498d332734dab6c0814725f80dd8e3a2df2a4fb613d8442263"
   end
 
   depends_on "rust" => :build
